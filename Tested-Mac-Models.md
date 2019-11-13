@@ -25,6 +25,7 @@ This page reports those models where mbpfan was tested successfully. It does not
 ## Tested iMac/Mac mini Models
 
 - iMac Retina 16.2 21.5" (Intel i5 - Linux 4.4.0 Ubuntu 16.04)
+- iMac 12,2 27" (Intel i5-2500S -  Linux 4.15 Ubuntu 18.04)
 - iMac 12,1 21.5" (Intel i7 - Linux 4.6.4)
 - iMac 5,1 17" (Intel T7400 (Core 2 Duo) - Linux 14.04 Ubuntu)
 - Mac mini 2,1 (Core 2 Duo - Linux 4.4.0)
