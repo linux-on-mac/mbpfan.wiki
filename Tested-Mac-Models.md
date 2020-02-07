@@ -35,5 +35,6 @@ This page reports those models where mbpfan was tested successfully. It does not
 
 ## Tested Mac Pro Models
 
+- Mac Pro 1,1 ( Linux 5.3.0-29-lowlatency/Ubuntu 19.10 )
 - Mac Pro 3,1
 - Mac Pro 4,1 (with 5,1 firmware and hex-core Xeon X5690 mod - Linux 4.14)
