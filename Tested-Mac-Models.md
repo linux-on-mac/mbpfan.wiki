@@ -2,6 +2,11 @@
 
 This page reports those models where mbpfan was tested successfully. It does not necessarily mean that the daemon does not work on non-listed models.
 
+If you don't already know your MacBook's product name and CPU, use these commands:
+
+    $ dmidecode --type 1 | grep "Product Name:"
+    $ grep 'model name' /proc/cpuinfo
+
 ## Tested MacBook Models
 
 - MacBook Pro 12,1 13"  (Intel i5 - Linux 4.20)
