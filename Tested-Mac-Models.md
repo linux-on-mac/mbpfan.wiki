@@ -9,6 +9,7 @@ If you don't already know your MacBook's product name and CPU, use these command
 
 ## Tested MacBook Models
 
+- MacBook Pro 15,1 15"  (Intel i7 - Linux 5.7.15, refer to issue #220 for troubleshooting)
 - MacBook Pro 12,1 13"  (Intel i5 - Linux 4.20)
 - MacBook Pro 11,4 15"  (Intel i7 - Linux 4.9.41)
 - MacBook Pro 11,1 13"  (Intel i5 - Linux 3.14, Linux 3.15)
