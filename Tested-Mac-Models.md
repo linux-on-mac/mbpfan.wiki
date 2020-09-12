@@ -13,6 +13,7 @@ If you don't already know your MacBook's product name and CPU, use these command
 - MacBook Pro 12,1 13"  (Intel i5 - Linux 4.20)
 - MacBook Pro 11,4 15"  (Intel i7 - Linux 4.9.41)
 - MacBook Pro 11,1 13"  (Intel i5 - Linux 3.14, Linux 3.15)
+- MacBook Pro 10,1 15"  (Intel i7 - Linux 5.6.15)
 - MacBook Pro 9,2 13"  (Intel i5/i7 - Linux 3.10)
 - MacBook Pro 8,2 15"  (Intel i7 - Linux 3.6.2)
 - MacBook Pro 8,1 13"  (Intel i5 - 2435M Linux 5.0.9 Fedora 30)
