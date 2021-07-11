@@ -36,6 +36,7 @@ If you don't already know your MacBook's product name and CPU, use these command
 - iMac 13,2 27" (Intel i5-3470S -  Linux 5.4.0 elementary OS 5.1.7 (Base Ubuntu 18.04))
 - iMac 12,2 27" (Intel i5-2500S -  Linux 4.15 Ubuntu 18.04)
 - iMac 12,1 21.5" (Intel i7 - Linux 4.6.4)
+- iMac 11,2 21.5" (Core i5-680 - Linux 5.8.0 Ubuntu 20.04)
 - iMac 5,1 17" (Intel T7400 (Core 2 Duo) - Linux 14.04 Ubuntu)
 - Mac mini 2,1 (Core 2 Duo - Linux 4.4.0)
 - Mac mini 3,1 (Core 2 Duo - Linux 5.3.1 Fedora 31)
