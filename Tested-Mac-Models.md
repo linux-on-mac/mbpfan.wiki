@@ -28,6 +28,7 @@ If you don't already know your MacBook's product name and CPU, use these command
 - MacBook Air 5,2 13"  (Intel i5 - Linux 3.16)
 - MacBook Air 1,1 13"  (Intel Core Duo - Linux 4.4, Linux 4.8)
 - MacBook Air 7,2 13"  (Intel Core Duo - Linux 4.10)
+- MacBook Air 7,2 13"  (Intel i5 - Linux 5.13.5)
 - MacBook 1,1 (Intel Core Duo - Linux 3.16)
 
 ## Tested iMac/Mac mini Models
