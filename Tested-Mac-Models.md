@@ -45,8 +45,8 @@ If you don't already know your MacBook's product name and CPU, use these command
 - Mac mini 2,1 (Core 2 Duo - Linux 4.4.0)
 - Mac mini 3,1 (Core 2 Duo - Linux 5.3.1 Fedora 31)
 - Mac mini 5,3 (Core i7 2.0 - Linux 4.4.0 elementary/Ubuntu)
-- Mac mini 6,1 (Core i7 2.3 - Linux 4.7.3-4-ck Archlinux)
-- Mac mini 6,2 (Core i7 2.3 GHz - Linux 5.10 LMDE 5 (Debian 11 base))
+- Mac mini 6,2 (Core i7 2.3 - Linux 4.7.3-4-ck Archlinux)
+- Mac mini 6,2 (Core i7 2.3 - Linux 5.10 LMDE 5 (Debian 11 base))
 
 ## Tested Mac Pro Models
 
