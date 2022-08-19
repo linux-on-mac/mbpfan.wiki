@@ -2,7 +2,7 @@
 
 This page reports those models where mbpfan was tested successfully. It does not necessarily mean that the daemon does not work on non-listed models.
 
-If you don't already know your MacBook's product name and CPU, use these commands:
+If you don't already know your Mac's product name and CPU, use these commands:
 
     $ dmidecode --type 1 | grep "Product Name:"
     $ grep 'model name' /proc/cpuinfo
@@ -34,7 +34,7 @@ If you don't already know your MacBook's product name and CPU, use these command
 - MacBook Air 7,2 13"  (Intel i5 - Linux 5.13.5)
 - MacBook 1,1 (Intel Core Duo - Linux 3.16)
 
-## Tested iMac/Mac mini Models
+## Tested iMac Models
 
 - iMac Retina 16.2 21.5" (Intel i5 - Linux 4.4.0 Ubuntu 16.04)
 - iMac 13,2 27" (Intel i5-3470S -  Linux 5.4.0 elementary OS 5.1.7 (Base Ubuntu 18.04))
@@ -42,6 +42,9 @@ If you don't already know your MacBook's product name and CPU, use these command
 - iMac 12,1 21.5" (Intel i7 - Linux 4.6.4)
 - iMac 11,2 21.5" (Core i5-680 - Linux 5.8.0 Ubuntu 20.04)
 - iMac 5,1 17" (Intel T7400 (Core 2 Duo) - Linux 14.04 Ubuntu)
+
+## Tested Mac Mini Models
+
 - Mac mini 2,1 (Core 2 Duo - Linux 4.4.0)
 - Mac mini 3,1 (Core 2 Duo - Linux 5.3.1 Fedora 31)
 - Mac mini 5,3 (Core i7 2.0 - Linux 4.4.0 elementary/Ubuntu)
