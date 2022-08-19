@@ -7,8 +7,14 @@ If you don't already know your Mac's product name and CPU, use these commands:
     $ dmidecode --type 1 | grep "Product Name:"
     $ grep 'model name' /proc/cpuinfo
 
-## Tested MacBook Models
+## Tested MacBook Air Models
+- MacBook Air 6,1 13"  (Intel i7 - Linux 3.13)
+- MacBook Air 5,2 13"  (Intel i5 - Linux 3.16)
+- MacBook Air 1,1 13"  (Intel Core Duo - Linux 4.4, Linux 4.8)
+- MacBook Air 7,2 13"  (Intel Core Duo - Linux 4.10)
+- MacBook Air 7,2 13"  (Intel i5 - Linux 5.13.5)
 
+## Tested MacBook Pro Models
 - MacBook Pro 16,2 13"  (Intel i7 - Linux 5.7.6, refer to issue #220 for troubleshooting)
 - MacBook Pro 15,1 15"  (Intel i7 - Linux 5.7.15, refer to issue #220 for troubleshooting)
 - MacBook Pro 12,1 13"  (Intel i5 - Linux 4.20)
@@ -27,11 +33,8 @@ If you don't already know your Mac's product name and CPU, use these commands:
 - MacBook Pro 6,2 15"  (Intel i7 - Linux 3.2.0)
 - MacBook Pro 3,1 17"  (Intel Core 2 Duo - Linux 5.0.7)
 - MacBook Pro 2,2 15"  (Intel Core 2 Duo - Linux 3.4.4)
-- MacBook Air 6,1 13"  (Intel i7 - Linux 3.13)
-- MacBook Air 5,2 13"  (Intel i5 - Linux 3.16)
-- MacBook Air 1,1 13"  (Intel Core Duo - Linux 4.4, Linux 4.8)
-- MacBook Air 7,2 13"  (Intel Core Duo - Linux 4.10)
-- MacBook Air 7,2 13"  (Intel i5 - Linux 5.13.5)
+
+## Tested MacBook Models
 - MacBook 1,1 (Intel Core Duo - Linux 3.16)
 
 ## Tested iMac Models
