@@ -4,7 +4,7 @@ This page reports those models where mbpfan was tested successfully. It does not
 
 If you don't already know your Mac's product name and CPU, use these commands:
 
-    $ dmidecode --type 1 | grep "Product Name:"
+    $ sudo dmidecode --type 1 | grep "Product Name:"
     $ grep 'model name' /proc/cpuinfo
 
 ## Tested MacBook Air Models
