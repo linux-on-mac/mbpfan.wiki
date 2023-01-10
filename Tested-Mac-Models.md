@@ -13,7 +13,7 @@ You can find the year from your model ID using the search feature at: https://ev
 - MacBook Air 7,2 13" (Early 2015 or 2017) (Intel i5 - Linux 5.13.5)
 - MacBook Air 6,1 13" (Mid 2013) (Intel i7 - Linux 3.13)
 - MacBook Air 5,2 13" (Mid 2012) (Intel i5 - Linux 3.16)
-- MacBook Air 7,2 13" (Incorrect ID?) (Intel Core Duo - Linux 4.10)
+- MacBook Air 4,1 11" (Mid 2011) (Intel i5 - Linux 6.1)
 - MacBook Air 1,1 13" (Original, Late 2008) (Intel Core Duo - Linux 4.4, Linux 4.8)
 
 ## Tested MacBook Pro Models
