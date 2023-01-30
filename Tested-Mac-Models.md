@@ -4,7 +4,7 @@ This page reports those models where mbpfan was tested successfully. It does not
 
 If you don't already know your Mac's product name and CPU, use these commands:
 
-    $ sudo dmidecode --type 1 | grep "Product Name:"
+    $ sudo dmidecode --string system-product-name
     $ grep 'model name' /proc/cpuinfo
 
 You can find the year from your model ID using the search feature at: https://everymac.com/ultimate-mac-lookup/.
