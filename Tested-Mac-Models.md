@@ -58,6 +58,7 @@ You can find the year from your model ID using the search feature at: https://ev
 
 ## Tested Mac Pro Models
 
+- Mac Pro 6,1 (End 2013) (Debian 11)
 - Mac Pro 4,1 (Early 2009) (with 5,1 firmware and hex-core Xeon X5690 mod - Linux 4.14)
 - Mac Pro 3,1 (Early 2008)
-- Mac Pro 1,1 (2006) ( Linux 5.3.0-29-lowlatency/Ubuntu 19.10 )
+- Mac Pro 1,1 (2006) ( Linux 5.3.0-29-lowlatency/Ubuntu 19.10)
