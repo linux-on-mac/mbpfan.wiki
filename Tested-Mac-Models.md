@@ -50,6 +50,7 @@ You can find the year from your model ID using the search feature at: https://ev
 
 ## Tested Mac Mini Models
 
+- Mac mini 7,1 (Late 2014) (Intel Core i5-4260U - Debian GNU/Linux 12, Kernel 6.5.0-0.deb12.4-amd64)
 - Mac mini 6,2 (Late 2012) (Core i7-3615QM - Linux 4.7.3-4-ck Archlinux, Linux 5.10 LMDE 5 (Debian 11 base), Linux 5.18 Parted Magic)
 - Mac mini 5,3 (Mid 2011, Server) (Core i7 2.0 - Linux 4.4.0 elementary/Ubuntu)
 - Mac mini 5,1 (Mid 2011) (Core 2 Duo - Linux 5.15.0)
