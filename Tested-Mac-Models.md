@@ -46,6 +46,7 @@ You can find the year from your model ID using the search feature at: https://ev
 - iMac 12,2 27" (Mid 2011) (Intel i5-2500S -  Linux 4.15 Ubuntu 18.04)
 - iMac 12,1 21.5" (Mid 2011) (Intel i7 - Linux 4.6.4)
 - iMac 11,2 21.5" (Mid 2010) (Core i5-680 - Linux 5.8.0 Ubuntu 20.04)
+- iMac 11,2 21.5" (Mid 2010) (Core i3-540 - Linux 6.8.0 Ubuntu 22.04)
 - iMac 5,1 17" (Late 2006) (Intel Core 2 Duo T7400 - Ubuntu 14.04)
 
 ## Tested Mac Mini Models
