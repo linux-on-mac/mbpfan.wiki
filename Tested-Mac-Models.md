@@ -33,6 +33,7 @@ You can find the year from your model ID using the search feature at: https://ev
 - MacBook Pro 7,1 15" (Incorrect ID?) (Intel Core 2 Duo - Linux 3.13)
 - MacBook Pro 6,2 15" (Mid 2010) (Intel i7 - Linux 3.5.0)
 - MacBook Pro 6,2 15" (Mid 2010) (Intel i7 - Linux 3.2.0)
+- MacBook Pro 5,1 15" (Late 2008) (Intel Core 2 Duo P8600 - Linux 6.8 [Ubuntu 24.04])
 - MacBook Pro 3,1 17" (Early 2008) (Intel Core 2 Duo - Linux 5.0.7)
 - MacBook Pro 2,2 15" (Mid 2007) (Intel Core 2 Duo - Linux 3.4.4)
 
